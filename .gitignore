@@ -1,0 +1,9 @@
+# Build output
+cmake-build-*/
+build/
+
+# CLion
+.idea/
+
+# Claude Code
+.claude/
